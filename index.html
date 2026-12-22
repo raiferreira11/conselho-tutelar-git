@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conselho Tutelar - Monteiro PB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand-mark">CT</div>
+
+    <div>
+        <p class="eyebrow">Município de Monteiro – PB</p>
+        <h1>Conselho Tutelar</h1>
+        <p class="subtitle">
+            Ficha individual de cadastro e atendimento presencial
+        </p>
+    </div>
+
+    <span class="confidential">Uso interno · Sigiloso</span>
+</header>
+
+<main class="container">
+
+    <section class="notice">
+        <strong>Documento sigiloso</strong>
+        <p>
+            Informações destinadas exclusivamente aos profissionais autorizados.
+        </p>
+    </section>
+
+    <form id="intakeForm">
+
+        <div id="formSections"></div>
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="section-number">12</span>
+                <div>
+                    <h2>Fotografia de identificação</h2>
+                    <p>Opcional — anexar somente quando necessário.</p>
+                </div>
+            </div>
+
+            <div class="photo-layout">
+                <label class="upload-box">
+                    <strong>Selecionar fotografia</strong>
+                    <input type="file" id="photoInput" accept="image/*">
+                </label>
+
+                <div class="photo-preview-wrap">
+                    <img id="photoPreview" hidden>
+                    <span id="photoPlaceholder">
+                        Pré-visualização 3×4
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button type="reset" class="button secondary" id="clearButton">
+                Limpar formulário
+            </button>
+
+            <button type="button" class="button primary" id="printButton">
+                Imprimir / Salvar em PDF
+            </button>
+        </div>
+
+    </form>
+
+    <footer>
+        <strong>CONSELHO TUTELAR DO MUNICÍPIO DE MONTEIRO – PB</strong>
+        <p>Zelando pelos direitos da criança e do adolescente.</p>
+        <small>
+            DOCUMENTO SIGILOSO – ACESSO RESTRITO AOS PROFISSIONAIS AUTORIZADOS.
+        </small>
+        <p>Rua Abílio Gerôncio Beliz, nº 289 – Monteiro/PB</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
